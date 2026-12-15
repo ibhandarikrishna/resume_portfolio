@@ -24,7 +24,8 @@
       <a href="#about">About</a>
       <a href="#experience">Experience</a>
       <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
+      <a href="#projects">Built</a>
+      <a href="#certified">Certified</a>
       <a href="#contact">Contact</a>
     </nav>
     <div class="nav-actions">
@@ -47,6 +48,10 @@
           <a class="btn primary" href="#experience">See my work</a>
           <a class="btn" href="Krishna_Bhandari_Resume.pdf" download>Download résumé ↓</a>
           <a class="btn ghost" href="#contact">Get in touch</a>
+        </div>
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/ibhandarikrishna/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://github.com/ibhandarikrishna" target="_blank" rel="noopener">GitHub ↗</a>
         </div>
         <div class="stats">
           <div class="stat"><b data-count="2.5" data-suffix="+" data-dec="1">0</b><span>Years in production</span></div>
@@ -100,7 +105,7 @@
       <div class="head reveal">
         <p class="tag">// 03 · experience</p>
         <h2>Where I've <span class="grad">shipped</span></h2>
-        <p class="sub"><b>Data Engineer</b> · Diggibyte Technologies, Bengaluru · March 2024 – Present</p>
+        <p class="sub"><b>Data Engineer</b> · Diggibyte Technologies, Bengaluru · March 2024 - Present</p>
       </div>
       <div class="tabs reveal" role="tablist">
         <button class="tab active" data-tab="0" role="tab">Operation Sustainability</button>
@@ -148,13 +153,27 @@
       <div class="skill-grid" id="skillGrid"></div>
     </section>
 
-    <!-- PROJECTS + CERTS -->
+    <!-- BUILT -->
     <section id="projects" class="section">
       <div class="head reveal">
-        <p class="tag">// 05 · projects &amp; credentials</p>
-        <h2>Built &amp; <span class="grad">certified</span></h2>
+        <p class="tag">// 05 · projects</p>
+        <h2><span class="grad">Built</span></h2>
       </div>
-      <div class="two">
+      <div class="proj-grid">
+        <div class="card tilt reveal">
+          <p class="tag">Android · Kotlin</p>
+          <h3>Air Share</h3>
+          <p>AirDrop-style offline file sharing from Android to iPhone, iPad, Mac and other Android phones. It runs a local HTTP server on the phone and pairs devices by QR code over Wi-Fi or hotspot. Files keep their original quality and names, and each session has its own code.</p>
+          <div class="tech"><span>Kotlin</span><span>Jetpack Compose</span><span>Material 3</span><span>ZXing</span></div>
+          <a class="link" href="https://github.com/ibhandarikrishna/airdrop_in_android" target="_blank" rel="noopener">github.com/ibhandarikrishna/airdrop_in_android →</a>
+        </div>
+        <div class="card tilt reveal">
+          <p class="tag">Data · Web app</p>
+          <h3>NSE Stock Swing &amp; Dip Analyzer</h3>
+          <p>Flask web app that pulls real NSE stock data from Yahoo Finance for a chosen date range. It reports the largest daily dip and the largest intraday swing. No API key needed, and it's set up for free hosting on Render.</p>
+          <div class="tech"><span>Python</span><span>Flask</span><span>yfinance</span><span>pandas</span></div>
+          <a class="link" href="https://github.com/ibhandarikrishna/nse-stock-analyzer" target="_blank" rel="noopener">github.com/ibhandarikrishna/nse-stock-analyzer →</a>
+        </div>
         <div class="card tilt reveal">
           <p class="tag">Project</p>
           <h3>Dictionary for Pronunciation Improvement</h3>
@@ -162,14 +181,46 @@
           <div class="tech"><span>Python</span></div>
           <a class="link" href="https://github.com/ibhandarikrishna/dictionary" target="_blank" rel="noopener">github.com/ibhandarikrishna/dictionary →</a>
         </div>
-        <div class="card reveal">
-          <p class="tag">Certifications</p>
-          <ul class="certs">
-            <li><span class="dot"></span><div><b>Databricks Certified Data Engineer Professional</b><small>Sept 2025</small></div></li>
-            <li><span class="dot"></span><div><b>Databricks Certified Data Engineer Associate</b><small>May 2024</small></div></li>
-            <li><span class="dot"></span><div><b>Data &amp; AI Governance with Unity Catalog</b><small>Sept 2024</small></div></li>
-          </ul>
+        <div class="card tilt reveal">
+          <p class="tag">Android · Java</p>
+          <h3>Renting Space</h3>
+          <p>Android app built in Java with Android Studio for searching houses, offices and apartments to rent.</p>
+          <div class="tech"><span>Java</span><span>Android Studio</span></div>
+          <a class="link" href="https://github.com/ibhandarikrishna/Renting-Space" target="_blank" rel="noopener">github.com/ibhandarikrishna/Renting-Space →</a>
         </div>
+        <div class="card tilt reveal">
+          <p class="tag">UI/UX · Mobile</p>
+          <h3>BookEase</h3>
+          <p>Mobile app UI/UX design for a travel-booking app, letting users find and book flights, cabs, trains and hotels from one simple, user-friendly interface.</p>
+          <div class="tech"><span>Figma</span><span>UI/UX</span><span>Mobile</span></div>
+          <a class="link" href="https://github.com/ibhandarikrishna/BookEase" target="_blank" rel="noopener">github.com/ibhandarikrishna/BookEase →</a>
+        </div>
+        <div class="card tilt reveal">
+          <p class="tag">UI/UX · Web &amp; Mobile</p>
+          <h3>TheConcept</h3>
+          <p>Conceptual website and mobile app design to promote and sell electric cycles — landing page, product listings, about and contact pages, with animated product transitions.</p>
+          <div class="tech"><span>Figma</span><span>UI/UX</span><span>Prototyping</span></div>
+          <a class="link" href="https://github.com/ibhandarikrishna/TheConcept" target="_blank" rel="noopener">github.com/ibhandarikrishna/TheConcept →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFIED -->
+    <section id="certified" class="section">
+      <div class="head reveal">
+        <p class="tag">// 06 · credentials</p>
+        <h2><span class="grad">Certified</span></h2>
+      </div>
+      <div class="card reveal">
+        <p class="tag">Certifications</p>
+        <ul class="certs">
+          <li><span class="dot"></span><div><b>Databricks Certified Data Engineer Professional</b><small>Sept 2025 · <a href="https://credentials.databricks.com/81c54b27-7eb6-40ff-a48d-b3b796e4263d" target="_blank" rel="noopener">verify ↗</a></small></div></li>
+          <li><span class="dot"></span><div><b>EDW-ETL Migration to the Data Intelligence Platform</b><small>Databricks · Feb 2025 · <a href="https://credentials.databricks.com/ed011833-e017-4104-b911-e8d0af37aff6" target="_blank" rel="noopener">verify ↗</a></small></div></li>
+          <li><span class="dot"></span><div><b>Data &amp; AI Governance with Unity Catalog</b><small>Sept 2024 · <a href="https://credentials.databricks.com/e0d234d0-fb08-40fb-a86b-b4e33b116e33" target="_blank" rel="noopener">verify ↗</a></small></div></li>
+          <li><span class="dot"></span><div><b>Databricks Certified Data Engineer Associate</b><small>May 2024 · <a href="https://credentials.databricks.com/ac3edc55-c3cf-4de1-aa67-e4fa0eaea459" target="_blank" rel="noopener">verify ↗</a></small></div></li>
+          <li><span class="dot"></span><div><b>Databricks Lakehouse Fundamentals</b><small>Academy Accreditation · Apr 2024 · <a href="https://credentials.databricks.com/54934769-6487-4727-a1eb-704b533678c1" target="_blank" rel="noopener">verify ↗</a></small></div></li>
+          <li><span class="dot"></span><div><b>Introduction to Front-End Development</b><small>Coursera · Sept 2023 · <a href="https://www.coursera.org/account/accomplishments/certificate/485TUQ9S3SLR" target="_blank" rel="noopener">verify ↗</a></small></div></li>
+        </ul>
       </div>
 
       <div class="edu reveal">
@@ -186,7 +237,7 @@
     <!-- CONTACT -->
     <section id="contact" class="section contact">
       <div class="head reveal">
-        <p class="tag">// 06 · contact</p>
+        <p class="tag">// 07 · contact</p>
         <h2>Let's build something <span class="grad">reliable</span>.</h2>
         <p class="sub">Open to data engineering roles and interesting pipeline problems.</p>
       </div>

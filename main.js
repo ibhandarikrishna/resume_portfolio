@@ -41,7 +41,7 @@
   $$('.reveal').forEach(el => io.observe(el));
 
   /* ---------- Typed roles ---------- */
-  const roles = ['Data Engineer', 'PySpark & Databricks builder', 'Medallion architecture fan', 'Pipeline owner, end to end', 'Databricks Certified Professional'];
+  const roles = ['Data Engineer', 'AI Data Engineer', 'Databricks Certified Professional'];
   const typed = $('#typed');
   let ri = 0, ci = 0, del = false;
   (function tick() {
@@ -264,7 +264,8 @@
     ['Go to About', 'section', () => go('#about')],
     ['Go to Experience', 'section', () => go('#experience')],
     ['Go to Skills', 'section', () => go('#skills')],
-    ['Go to Projects & Certs', 'section', () => go('#projects')],
+    ['Go to Built (Projects)', 'section', () => go('#projects')],
+    ['Go to Certified', 'section', () => go('#certified')],
     ['Go to Contact', 'section', () => go('#contact')],
     ['Toggle dark / light theme', 'action', toggleTheme],
     ['Download résumé (PDF)', 'action', () => { const a = document.createElement('a'); a.href = 'Krishna_Bhandari_Resume.pdf'; a.download = ''; a.click(); }],
