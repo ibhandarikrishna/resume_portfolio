@@ -14,6 +14,30 @@
   $('#themeBtn').onclick = toggleTheme;
   $('#year').textContent = new Date().getFullYear();
 
+  /* ---------- Live experience durations ----------
+     data-exp-since="YYYY-MM-DD" → "2.7+ years" (or the counter value for [data-count])
+     data-dur-since="YYYY-MM[-DD]" → "2 yrs 9 mos"
+     Both count full months elapsed; a month-only date counts calendar months. */
+  const monthsSince = s => {
+    const [y, m, d] = s.split('-').map(Number), now = new Date();
+    let mo = (now.getFullYear() - y) * 12 + now.getMonth() - (m - 1);
+    if (d && now.getDate() < d) mo--;
+    return Math.max(0, mo);
+  };
+  const yearsSince = s => (Math.floor(monthsSince(s) / 12 * 10) / 10).toFixed(1);
+  const fmtDur = mo => {
+    const y = Math.floor(mo / 12), m = mo % 12, out = [];
+    if (y) out.push(y + (y === 1 ? ' yr' : ' yrs'));
+    if (m || !y) out.push(m + (m === 1 ? ' mo' : ' mos'));
+    return out.join(' ');
+  };
+  $$('[data-exp-since]').forEach(el => {
+    const v = yearsSince(el.dataset.expSince);
+    if ('count' in el.dataset) { el.dataset.count = v; el.textContent = v + (el.dataset.suffix || ''); }
+    else el.textContent = v + '+ years';
+  });
+  $$('[data-dur-since]').forEach(el => { el.textContent = fmtDur(monthsSince(el.dataset.durSince)); });
+
   /* ---------- Mobile nav ---------- */
   $('#burger').onclick = () => $('#links').classList.toggle('open');
   $$('#links a').forEach(a => a.onclick = () => $('#links').classList.remove('open'));
@@ -252,7 +276,7 @@
   $$('.tilt').forEach(el => {
     el.addEventListener('pointermove', e => {
       const r = el.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
-      el.style.transform = `perspective(800px) rotateY(${x * 8}deg) rotateX(${-y * 8}deg)`;
+      el.style.transform = `perspective(900px) rotateY(${x * 4}deg) rotateX(${-y * 4}deg) translateY(-4px)`;
     });
     el.addEventListener('pointerleave', () => el.style.transform = '');
   });
@@ -260,12 +284,12 @@
   /* ---------- Command palette (Ctrl/Cmd+K) ---------- */
   const pal = $('#palette'), inp = $('#palInput'), list = $('#palList');
   const CMDS = [
-    ['Go to Pipeline', 'section', () => go('#pipeline')],
     ['Go to About', 'section', () => go('#about')],
     ['Go to Experience', 'section', () => go('#experience')],
+    ['Go to Pipeline (How I work)', 'section', () => go('#pipeline')],
     ['Go to Skills', 'section', () => go('#skills')],
-    ['Go to Built (Projects)', 'section', () => go('#projects')],
     ['Go to Certified', 'section', () => go('#certified')],
+    ['Go to Built (Projects)', 'section', () => go('#projects')],
     ['Go to Contact', 'section', () => go('#contact')],
     ['Toggle dark / light theme', 'action', toggleTheme],
     ['Download résumé (PDF)', 'action', () => { const a = document.createElement('a'); a.href = 'Krishna_Bhandari_Resume.pdf'; a.download = ''; a.click(); }],
