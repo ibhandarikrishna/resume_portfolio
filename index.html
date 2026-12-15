@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Krishna Bhandari — Data Engineer</title>
+  <meta name="description" content="Krishna Bhandari — Data Engineer building large-scale pipelines on Azure and Databricks. PySpark, Delta Lake, Airflow, Medallion architecture." />
+  <meta property="og:title" content="Krishna Bhandari — Data Engineer" />
+  <meta property="og:description" content="Pipelines on Azure & Databricks. Databricks Certified Data Engineer Professional." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <a href="#top" class="logo">kb<span>.</span>dev</a>
+    <nav class="links" id="links">
+      <a href="#pipeline">Pipeline</a>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="kbd-btn" id="paletteBtn" aria-label="Open command palette"><kbd>Ctrl</kbd><kbd>K</kbd></button>
+      <button class="icon-btn" id="themeBtn" aria-label="Toggle theme">◐</button>
+      <button class="icon-btn burger" id="burger" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <canvas id="bg"></canvas>
+      <div class="hero-inner">
+        <p class="eyebrow"><span class="pulse"></span> Available for new opportunities</p>
+        <h1>Hi, I'm <span class="grad">Krishna&nbsp;Bhandari</span>.</h1>
+        <p class="typed-line">I'm a <span id="typed"></span><span class="caret">|</span></p>
+        <p class="lead">I design and own production data pipelines on <b>Azure</b> and <b>Databricks</b> — turning messy source systems into clean, governed Gold tables that teams can trust.</p>
+        <div class="cta">
+          <a class="btn primary" href="#experience">See my work</a>
+          <a class="btn" href="Krishna_Bhandari_Resume.pdf" download>Download résumé ↓</a>
+          <a class="btn ghost" href="#contact">Get in touch</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b data-count="2.5" data-suffix="+" data-dec="1">0</b><span>Years in production</span></div>
+          <div class="stat"><b data-count="3">0</b><span>Databricks &amp; UC certs</span></div>
+          <div class="stat"><b data-count="2">0</b><span>Enterprise programs</span></div>
+          <div class="stat"><b data-count="8.75" data-dec="2">0</b><span>MCA CGPA</span></div>
+        </div>
+      </div>
+      <a href="#pipeline" class="scroll-hint">scroll ↓</a>
+    </section>
+
+    <!-- PIPELINE -->
+    <section id="pipeline" class="section">
+      <div class="head reveal">
+        <p class="tag">// 01 · how I work</p>
+        <h2>A pipeline you can <span class="grad">click through</span></h2>
+        <p class="sub">The architecture I run in production for a global emissions-tracking platform. Select a stage.</p>
+      </div>
+      <div class="pipe-wrap reveal">
+        <svg id="pipeSvg" viewBox="0 0 1000 250" role="img" aria-label="Data pipeline diagram"></svg>
+        <div class="pipe-detail" id="pipeDetail" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="head reveal">
+        <p class="tag">// 02 · about</p>
+        <h2>Pipelines first. <span class="grad">Everything else follows.</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="reveal">
+          <p class="big">Data Engineer with 2.5+ years building large-scale pipelines on Azure and Databricks, with hands-on expertise in Medallion architecture and end-to-end delivery.</p>
+          <p>I've independently owned critical production pipelines, including a global sustainability platform that processes emissions data across multiple countries. I'm a <b>Databricks Certified Data Engineer Professional</b>, currently contributing to the Sustainability and Qlik/legacy-flow migration programs at <b>Diggibyte Technologies</b>.</p>
+          <p>Outside work: consumer tech (phones, next-gen computing), photography, football, carrom — and learning about different cultures.</p>
+          <div class="chips">
+            <span class="chip">📍 Bageshwar, India</span>
+            <span class="chip">🗣 English · Hindi</span>
+            <span class="chip">🎓 MCA, VIT Bhopal</span>
+          </div>
+        </div>
+        <div class="term reveal">
+          <div class="term-bar"><i></i><i></i><i></i><span>silver_to_gold.py</span></div>
+          <pre id="code" aria-label="Code sample"></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+      <div class="head reveal">
+        <p class="tag">// 03 · experience</p>
+        <h2>Where I've <span class="grad">shipped</span></h2>
+        <p class="sub"><b>Data Engineer</b> · Diggibyte Technologies, Bengaluru · March 2024 – Present</p>
+      </div>
+      <div class="tabs reveal" role="tablist">
+        <button class="tab active" data-tab="0" role="tab">Operation Sustainability</button>
+        <button class="tab" data-tab="1" role="tab">FTB Benchmark &amp; Qlik Migration</button>
+      </div>
+      <div class="panels reveal">
+        <article class="panel active" data-panel="0">
+          <div class="panel-top">
+            <div><h3>Operation Sustainability</h3><p class="client">Swedish multinational home-appliance manufacturer</p></div>
+            <span class="date">Jun 2024 – Present</span>
+          </div>
+          <ul class="bul">
+            <li>Sole Data Engineer owning end-to-end pipeline design, development and maintenance for a <b>global emissions-tracking platform</b> serving operations across multiple countries.</li>
+            <li>Built ingestion from on-prem <b>SQL Server</b>, <b>SharePoint</b> files and <b>ADLS Gen2</b> Delta tables using Azure Data Factory; orchestrated with <b>Apache Airflow</b>.</li>
+            <li>Maintained and refactored legacy <b>SSIS</b> and T-SQL flows while progressively migrating logic to <b>Databricks + PySpark</b>.</li>
+            <li>Processed worldwide product data to surface <b>CO₂ reduction</b> metrics and harmful-gas emission trends for the client's environmental reporting.</li>
+            <li>Managed Delta Lake tables on ADLS Gen2 with <b>Medallion architecture</b> for data quality and downstream consumability.</li>
+          </ul>
+          <div class="tech"><span>Azure Data Factory</span><span>Databricks</span><span>PySpark</span><span>Delta Lake</span><span>SQL Server</span><span>Airflow</span><span>SSIS</span><span>ADLS Gen2</span><span>SharePoint</span></div>
+        </article>
+        <article class="panel" data-panel="1">
+          <div class="panel-top">
+            <div><h3>FTB Benchmark &amp; Qlik Migration</h3><p class="client">Swedish multinational home-appliance manufacturer</p></div>
+            <span class="date">Oct 2025 – Mar 2026</span>
+          </div>
+          <ul class="bul">
+            <li>Re-architected legacy <b>Qlik</b> report logic by migrating calculation-heavy stored procedures and business rules into optimised <b>PySpark</b> functions on Databricks, removing reliance on Qlik.</li>
+            <li>Designed modular tables in <b>Unity Catalog</b> following Bronze → Silver → Gold, delivering clean, governed data for BI.</li>
+            <li>Worked with the Power BI team to validate that Gold tables met report requirements.</li>
+            <li>Ingested via <b>MDMF</b>, transformed through <b>ePERP</b>; orchestrated all tasks in Airflow with full Git-based version control.</li>
+          </ul>
+          <div class="tech"><span>Databricks</span><span>Unity Catalog</span><span>PySpark</span><span>Delta Lake</span><span>SQL</span><span>Airflow</span><span>Git</span><span>MDMF</span><span>ePERP</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="head reveal">
+        <p class="tag">// 04 · toolbox</p>
+        <h2>Tools I <span class="grad">reach for</span></h2>
+        <p class="sub">Filter by category.</p>
+      </div>
+      <div class="filters reveal" id="filters"></div>
+      <div class="skill-grid" id="skillGrid"></div>
+    </section>
+
+    <!-- PROJECTS + CERTS -->
+    <section id="projects" class="section">
+      <div class="head reveal">
+        <p class="tag">// 05 · projects &amp; credentials</p>
+        <h2>Built &amp; <span class="grad">certified</span></h2>
+      </div>
+      <div class="two">
+        <div class="card tilt reveal">
+          <p class="tag">Project</p>
+          <h3>Dictionary for Pronunciation Improvement</h3>
+          <p>Python web application that helps users improve pronunciation and build vocabulary across multiple languages. Built collaboratively in a team of 2.</p>
+          <div class="tech"><span>Python</span></div>
+          <a class="link" href="https://github.com/ibhandarikrishna/dictionary" target="_blank" rel="noopener">github.com/ibhandarikrishna/dictionary →</a>
+        </div>
+        <div class="card reveal">
+          <p class="tag">Certifications</p>
+          <ul class="certs">
+            <li><span class="dot"></span><div><b>Databricks Certified Data Engineer Professional</b><small>Sept 2025</small></div></li>
+            <li><span class="dot"></span><div><b>Databricks Certified Data Engineer Associate</b><small>May 2024</small></div></li>
+            <li><span class="dot"></span><div><b>Data &amp; AI Governance with Unity Catalog</b><small>Sept 2024</small></div></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="edu reveal">
+        <p class="tag">Education</p>
+        <div class="edu-grid">
+          <div><b>MCA</b><span>Vellore Institute of Technology, Bhopal</span><em>8.75 CGPA · Aug 2024</em></div>
+          <div><b>BCA</b><span>Ambedkar Institute of Technology</span><em>8.67 CGPA · Apr 2022</em></div>
+          <div><b>12th</b><span>Kendriya Vidyalaya, Kausani</span><em>83.8% · May 2018</em></div>
+          <div><b>10th</b><span>Kendriya Vidyalaya, Kausani</span><em>10 CGPA · May 2016</em></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <div class="head reveal">
+        <p class="tag">// 06 · contact</p>
+        <h2>Let's build something <span class="grad">reliable</span>.</h2>
+        <p class="sub">Open to data engineering roles and interesting pipeline problems.</p>
+      </div>
+      <div class="cta center reveal">
+        <a class="btn primary" href="mailto:ibhandarikrishna@gmail.com" id="mailBtn">ibhandarikrishna@gmail.com</a>
+        <a class="btn" href="https://www.linkedin.com/in/ibhandarikrishna/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="btn" href="https://github.com/ibhandarikrishna" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">© <span id="year"></span> Krishna Bhandari · Press <kbd>Ctrl</kbd> <kbd>K</kbd> to navigate · Try the Konami code 😉</footer>
+
+  <!-- COMMAND PALETTE -->
+  <div class="palette" id="palette" hidden>
+    <div class="palette-box">
+      <input id="palInput" placeholder="Jump to… (type to filter)" autocomplete="off" />
+      <ul id="palList"></ul>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
