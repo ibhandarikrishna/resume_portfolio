@@ -187,24 +187,27 @@
 
   /* ---------- Code typing in terminal ---------- */
   const code = [
-    ['c', '# Silver → Gold: emissions KPIs'],
-    ['k', 'from ', 'n', 'pyspark.sql ', 'k', 'import ', '', 'functions ', 'k', 'as ', '', 'F'],
+    ['c', '# whoami.py — a quick intro'],
+    ['k', 'from ', '', 'datetime ', 'k', 'import ', '', 'date'],
     ['', ''],
-    ['', 'silver = spark.', 'f', 'table', '', '(', 's', '"main.silver.emissions"', '', ')'],
+    ['k', 'class ', 'f', 'Krishna', '', ':'],
+    ['', '    role    = ', 's', '"Data Engineer"'],
+    ['', '    company = ', 's', '"Diggibyte Technologies"'],
+    ['', '    since   = ', 'f', 'date', '', '(', 'n', '2024', '', ', ', 'n', '3', '', ', ', 'n', '4', '', ')'],
+    ['', '    stack   = [', 's', '"Azure"', '', ', ', 's', '"Databricks"', '', ', ', 's', '"PySpark"', '', ','],
+    ['', '               ', 's', '"Delta Lake"', '', ', ', 's', '"Unity Catalog"', '', ','],
+    ['', '               ', 's', '"Airflow"', '', ', ', 's', '"SQL"', '', ']'],
+    ['', '    certs   = [', 's', '"Databricks DE Professional"', '', ','],
+    ['', '               ', 's', '"Databricks DE Associate"', '', ']'],
     ['', ''],
-    ['', 'gold = (silver'],
-    ['', '  .', 'f', 'groupBy', '', '(', 's', '"country"', '', ', ', 's', '"product_line"', '', ', ', 's', '"year"', '', ')'],
-    ['', '  .', 'f', 'agg', '', '('],
-    ['', '    F.', 'f', 'sum', '', '(', 's', '"co2_kg"', '', ').', 'f', 'alias', '', '(', 's', '"total_co2"', '', '),'],
-    ['', '    F.', 'f', 'avg', '', '(', 's', '"co2_per_unit"', '', ').', 'f', 'alias', '', '(', 's', '"intensity"', '', ')'],
-    ['', '  ))'],
+    ['', '    ', 'k', 'def ', 'f', 'motto', '', '(', 'k', 'self', '', '):'],
+    ['', '        ', 'k', 'return ', 's', '"Bronze → Silver → Gold, governed."'],
     ['', ''],
-    ['', 'gold.write.', 'f', 'format', '', '(', 's', '"delta"', '', ')\\'],
-    ['', '  .', 'f', 'mode', '', '(', 's', '"overwrite"', '', ')\\'],
-    ['', '  .', 'f', 'saveAsTable', '', '(', 's', '"main.gold.co2_trends"', '', ')'],
-    ['c', '# ✓ governed by Unity Catalog']
-  ];
-  const html = code.map(line => {
+    ['', 'me = ', 'f', 'Krishna', '', '()'],
+    ['f', 'print', '', '(', 's', 'f"{me.role} @ {me.company}"', '', ')'],
+    ['c', '# → Data Engineer @ Diggibyte Technologies'],
+    ['c', '# ✓ open to new opportunities']
+  ];  const html = code.map(line => {
     let o = '';
     for (let i = 0; i < line.length; i += 2) {
       const cls = line[i], txt = (line[i + 1] || '').replace(/&/g, '&amp;').replace(/</g, '&lt;');
